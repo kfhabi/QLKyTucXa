@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>QLKyTucXa_BUL_</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\QLKyTucXa(DALE)\QLKyTucXa(DAL).csproj" />
+    <ProjectReference Include="..\QLKyTucXa(Entity)\QLKyTucXa(Entities).csproj" />
+  </ItemGroup>
+
+</Project>
